@@ -1,3 +1,5 @@
+# Author: Alikhan Azhden
+
 # OOP (Java) Assignment 1: Petri Lab
 
 ## 1\. What the program does
@@ -82,7 +84,7 @@ assignment1-petri-lab/
 
 ├── README.md
 
-└── .gitignore```
+└── .gitignore
 
 \## Test Results
 

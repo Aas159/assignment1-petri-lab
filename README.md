@@ -84,3 +84,19 @@ assignment1-petri-lab/
 
 └── .gitignore```
 
+\## Test Results
+
+
+
+The project was compiled and tested using Eclipse Temurin JDK 17.
+
+
+
+\- Compilation: successful
+
+\- Automated tests: 59 passed, 0 failed
+
+\- Main simulation: executed successfully
+
+\- Edge cases: tested, including a full Petri dish
+

@@ -11,7 +11,7 @@ Requirements: Java 17 or newer.
 Run these commands from the project root:
 
 ```bash
-javac -d out src/\*.java
+javac -d out src/\\\*.java
 java -cp out Main
 java -cp out PetriTests
 ```
@@ -48,23 +48,39 @@ During testing, my first `removeDead()` version reduced `count` but did not shif
 
 ## 5\. AI use
 
-ChatGPT was used to review the Java implementation, and UML diagram.
+ChatGPT was used to review the Java implementation and the UML class diagram. All code was compiled and tested locally.
 
-## Project structure
+
+
+\## Project structure
+
+
 
 ```text
+
 assignment1-petri-lab/
+
 ├── src/
+
 │   ├── Microbe.java
+
 │   ├── PetriDish.java
+
 │   ├── Main.java
+
 │   └── PetriTests.java
+
 ├── docs/
+
 │   ├── classes.png
+
 │   └── screenshots/
+
 │       ├── main-output.png
+
 │       └── tests-passing.png
+
 ├── README.md
-└── .gitignore
-```
+
+└── .gitignore```
 

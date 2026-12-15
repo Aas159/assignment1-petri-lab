@@ -129,7 +129,17 @@ public class PetriTests {
         check("removeDead compacts survivors in original order", cleanup.getCount() == 2 && cleanup.get(0) == keepA && cleanup.get(1) == keepB);
         check("removeDead clears freed cells", cleanup.get(2) == null);
         check("dish toString reports capacity and average", cleanup.toString().contains("2/5") && cleanup.toString().contains("avg energy 55.0"));
+	PetriDish fullTick = new PetriDish("Full Tick", 1);
+	Microbe fullParent = new Microbe("FullParent", "E.coli", 90, 1.0);
+	fullTick.add(fullParent);
 
+	int fullDaughters = fullTick.tick();
+
+	check("full dish does not add a daughter",
+        	fullDaughters == 0 && fullTick.getCount() == 1);
+
+	check("full dish division behavior is consistent",
+        	fullParent.getEnergy() == 43);
         System.out.println();
         System.out.println("Passed: " + passed);
         System.out.println("Failed: " + failed);
